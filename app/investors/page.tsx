@@ -18,7 +18,7 @@ export default function ForInvestors() {
               The judgment gap is the real problem.
             </h1>
             <p className="mt-6 text-lg lg:text-xl text-navy-600 leading-relaxed">
-              Platforms have democratized access to deals. Anyone can join a syndicate, evaluate a fund, or review a startup pitch. But when the deck lands in front of you, what happens next?
+              Platforms have opened access to deals. Anyone can join a syndicate, evaluate a fund, or review a startup pitch. But when the deck lands in front of you, what happens next?
             </p>
             <p className="mt-4 text-lg text-navy-600 leading-relaxed">
               Not because you lack capital. Not because you lack access. Because you're working without the pattern recognition that takes a decade and hundreds of investments to build.

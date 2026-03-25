@@ -20,7 +20,7 @@ const faqs = [
   {
     category: 'general',
     question: 'What is Pegasus?',
-    answer: 'Pegasus is an AI-powered investment analysis platform. Forward a pitch deck or fund document, and receive a comprehensive IC-ready brief within minutes. The platform learns from your decisions over time, building institutional memory that compounds with every evaluation.',
+    answer: 'Pegasus is an investment analysis platform. Forward a pitch deck or fund document, and receive a comprehensive IC-ready brief within minutes. The platform learns from your decisions over time, building institutional memory that compounds with every evaluation.',
   },
   {
     category: 'general',
