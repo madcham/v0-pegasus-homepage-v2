@@ -54,8 +54,8 @@ export default function Home() {
       <section className="pt-32 pb-20 lg:pt-40 lg:pb-32">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="max-w-3xl">
-            <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-navy-950 leading-tight text-balance">
-              The analyst who never forgets
+            <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-navy-950 leading-tight text-balance">
+              Every deal you've ever seen. Every deal in front of you now. Every deal worth seeing before it arrives.
             </h1>
             <p className="mt-6 text-lg lg:text-xl text-navy-600 leading-relaxed max-w-2xl">
               Every company you evaluate strengthens every evaluation that follows. Pegasus gives you an IC-ready brief in minutes, not weeks.
@@ -76,7 +76,7 @@ export default function Home() {
               <div className="flex items-center gap-3 px-4 py-2 bg-card border border-navy-200 rounded-lg">
                 <span className="text-sm text-navy-600">Or try it yourself:</span>
                 <code className="text-sm font-mono text-navy-900 bg-navy-100 px-2 py-1 rounded">
-                  deals@getpegasus.ai
+                  analyze@in.getpegasus.ai
                 </code>
               </div>
             </div>
@@ -327,7 +327,7 @@ export default function Home() {
             <div className="flex items-center gap-3 px-4 py-2 bg-navy-900 border border-navy-700 rounded-lg">
               <span className="text-sm text-navy-400">Or send a deck to:</span>
               <code className="text-sm font-mono text-navy-50 bg-navy-800 px-2 py-1 rounded">
-                deals@getpegasus.ai
+                analyze@in.getpegasus.ai
               </code>
             </div>
           </div>
