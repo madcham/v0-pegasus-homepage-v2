@@ -6,8 +6,8 @@ import { Button } from '@/components/ui/button'
 import { Menu, X } from 'lucide-react'
 
 const navLinks = [
-  { href: '/for-founders', label: 'FOR FOUNDERS' },
-  { href: '/for-investors', label: 'FOR INVESTORS' },
+  { href: '/founders', label: 'FOR FOUNDERS' },
+  { href: '/investors', label: 'FOR INVESTORS' },
   { href: '/pricing', label: 'PRICING' },
   { href: '/faq', label: 'FAQ' },
 ]
