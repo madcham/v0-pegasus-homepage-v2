@@ -4,7 +4,7 @@ export function PegasusBrief() {
   return (
     <div className="relative">
       {/* Brief card with slight rotation and shadow */}
-      <div className="bg-card rounded-lg border-2 border-navy-200 shadow-2xl shadow-navy-900/10 overflow-hidden transform rotate-1 hover:rotate-0 transition-transform duration-500">
+      <div className="bg-card rounded-lg border-2 border-navy-200 shadow-2xl shadow-navy-900/10 overflow-hidden hover:shadow-3xl transition-shadow duration-300">
         {/* Header */}
         <div className="bg-navy-900 px-6 py-4">
           <div className="flex items-center justify-between">

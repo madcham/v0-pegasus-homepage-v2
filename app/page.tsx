@@ -58,7 +58,7 @@ export default function Home() {
               Every deal you've ever seen. Every deal in front of you now. Every deal worth seeing before it arrives.
             </h1>
             <p className="mt-6 text-lg lg:text-xl text-navy-600 leading-relaxed max-w-2xl">
-              Every company you evaluate strengthens every evaluation that follows. Pegasus gives you an IC-ready brief in minutes, not weeks.
+              One platform. One memory. A team of AI analysts that knows your thesis better with every decision you make.
             </p>
             
             {/* Dual CTA */}
@@ -108,7 +108,7 @@ export default function Home() {
           <div className="mb-12">
             <p className="text-xs tracking-wider text-navy-500 mb-4">MEET YOUR ANALYSTS</p>
             <h2 className="font-serif text-3xl lg:text-4xl text-navy-950 leading-tight text-balance max-w-2xl">
-              Six specialized agents. One unified verdict.
+              Specialized agents. One unified verdict.
             </h2>
             <p className="mt-4 text-navy-600 leading-relaxed max-w-2xl">
               Each agent focuses on a single dimension of the investment thesis, then the IC Chair synthesizes their perspectives into an actionable brief.
@@ -275,30 +275,14 @@ export default function Home() {
       <section className="py-20 lg:py-32">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="bg-navy-100 rounded-2xl p-8 lg:p-12 border border-navy-200">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
-              <div>
-                <p className="text-xs tracking-wider text-navy-500 mb-4">FOR INSTITUTIONAL INVESTORS</p>
-                <h2 className="font-serif text-3xl text-navy-950 leading-tight text-balance">
-                  Also works for funds with existing processes
-                </h2>
-                <p className="mt-4 text-navy-600 leading-relaxed">
-                  Pegasus integrates with your workflow, not the other way around. Use it for first-pass triage, associate training, or IC prep. Export briefs in your format.
-                </p>
-              </div>
-              <div className="flex flex-col gap-4">
-                <div className="bg-card p-5 rounded-lg border border-navy-200">
-                  <p className="font-medium text-navy-900">Deal flow triage</p>
-                  <p className="text-sm text-navy-600 mt-1">Process 10x more inbound without increasing headcount</p>
-                </div>
-                <div className="bg-card p-5 rounded-lg border border-navy-200">
-                  <p className="font-medium text-navy-900">Associate acceleration</p>
-                  <p className="text-sm text-navy-600 mt-1">New team members produce partner-quality analysis faster</p>
-                </div>
-                <div className="bg-card p-5 rounded-lg border border-navy-200">
-                  <p className="font-medium text-navy-900">IC preparation</p>
-                  <p className="text-sm text-navy-600 mt-1">Generate comprehensive briefing docs in minutes</p>
-                </div>
-              </div>
+            <div className="max-w-3xl">
+              <p className="text-xs tracking-wider text-navy-500 mb-4">ALSO WORKS FOR FUNDS</p>
+              <h2 className="font-serif text-3xl text-navy-950 leading-tight text-balance">
+                You analyze companies. We also analyze the funds investing in them.
+              </h2>
+              <p className="mt-6 text-navy-600 leading-relaxed text-lg">
+                For LPs and family offices allocating to funds, Pegasus runs a parallel analyst panel: GP track record, strategy coherence, portfolio attribution, performance against Cambridge Associates benchmarks, differentiation, and LP terms. Same architecture, same depth, built for the other side of the table.
+              </p>
             </div>
           </div>
         </div>
