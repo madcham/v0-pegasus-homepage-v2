@@ -3,12 +3,12 @@ import Link from 'next/link'
 export function Footer() {
   return (
     <footer className="bg-navy-900 text-navy-50">
-      <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-12 lg:gap-8">
+      <div className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:px-8">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-8">
           {/* Brand */}
-          <div className="lg:col-span-2">
-            <span className="font-serif text-2xl tracking-tight">PEGASUS</span>
-            <p className="mt-4 text-navy-300 text-sm leading-relaxed max-w-md">
+          <div className="col-span-2">
+            <span className="font-serif text-xl sm:text-2xl tracking-tight">PEGASUS</span>
+            <p className="mt-3 sm:mt-4 text-navy-300 text-xs sm:text-sm leading-relaxed max-w-md">
               The analyst who never forgets. Every company you evaluate strengthens every evaluation that follows.
             </p>
           </div>

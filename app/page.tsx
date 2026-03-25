@@ -62,20 +62,20 @@ export default function Home() {
             </p>
             
             {/* Dual CTA */}
-            <div className="mt-10 flex flex-col sm:flex-row gap-4">
+            <div className="mt-10 flex flex-col gap-4">
               <Button 
                 asChild
                 size="lg"
-                className="bg-navy-900 text-navy-50 hover:bg-navy-800 font-medium px-8"
+                className="bg-navy-900 text-navy-50 hover:bg-navy-800 font-medium px-8 w-full sm:w-auto"
               >
                 <Link href="/book">
                   Book a conversation
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
-              <div className="flex items-center gap-3 px-4 py-2 bg-card border border-navy-200 rounded-lg">
+              <div className="flex flex-col sm:flex-row items-start sm:items-center gap-2 sm:gap-3 px-4 py-3 bg-card border border-navy-200 rounded-lg">
                 <span className="text-sm text-navy-600">Or try it yourself:</span>
-                <code className="text-sm font-mono text-navy-900 bg-navy-100 px-2 py-1 rounded">
+                <code className="text-xs sm:text-sm font-mono text-navy-900 bg-navy-100 px-2 py-1 rounded break-all">
                   analyze@in.getpegasus.ai
                 </code>
               </div>
@@ -297,20 +297,20 @@ export default function Home() {
           <p className="mt-6 text-navy-300 text-lg max-w-xl mx-auto leading-relaxed">
             Join the funds building compounding advantage with Pegasus.
           </p>
-          <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="mt-10 flex flex-col gap-4 items-center">
             <Button 
               asChild
               size="lg"
-              className="bg-navy-50 text-navy-950 hover:bg-navy-100 font-medium px-8"
+              className="bg-navy-50 text-navy-950 hover:bg-navy-100 font-medium px-8 w-full sm:w-auto"
             >
               <Link href="/book">
                 Book a conversation
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
-            <div className="flex items-center gap-3 px-4 py-2 bg-navy-900 border border-navy-700 rounded-lg">
+            <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 px-4 py-3 bg-navy-900 border border-navy-700 rounded-lg w-full sm:w-auto">
               <span className="text-sm text-navy-400">Or send a deck to:</span>
-              <code className="text-sm font-mono text-navy-50 bg-navy-800 px-2 py-1 rounded">
+              <code className="text-xs sm:text-sm font-mono text-navy-50 bg-navy-800 px-2 py-1 rounded break-all">
                 analyze@in.getpegasus.ai
               </code>
             </div>

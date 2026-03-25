@@ -105,38 +105,40 @@ export default function ForInvestors() {
             </h2>
           </div>
 
-          <div className="overflow-hidden rounded-xl border-2 border-navy-200">
-            <table className="w-full">
-              <thead>
-                <tr className="bg-navy-100">
-                  <th className="text-left px-6 py-4 text-sm font-medium text-navy-700"></th>
-                  <th className="text-left px-6 py-4 text-sm font-medium text-navy-500">Before Pegasus</th>
-                  <th className="text-left px-6 py-4 text-sm font-medium text-navy-900">After Pegasus</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-navy-200">
-                <tr className="bg-card">
-                  <td className="px-6 py-4 text-sm text-navy-700 font-medium">Hours per deal</td>
-                  <td className="px-6 py-4 text-sm text-navy-500">6–8 hrs</td>
-                  <td className="px-6 py-4 text-sm text-navy-900 font-medium">1–2 hrs</td>
-                </tr>
-                <tr className="bg-card">
-                  <td className="px-6 py-4 text-sm text-navy-700 font-medium">IC prep time</td>
-                  <td className="px-6 py-4 text-sm text-navy-500">4 hrs</td>
-                  <td className="px-6 py-4 text-sm text-navy-900 font-medium">30 min</td>
-                </tr>
-                <tr className="bg-card">
-                  <td className="px-6 py-4 text-sm text-navy-700 font-medium">Decision documentation</td>
-                  <td className="px-6 py-4 text-sm text-navy-500">Manual</td>
-                  <td className="px-6 py-4 text-sm text-navy-900 font-medium">Automatic</td>
-                </tr>
-                <tr className="bg-card">
-                  <td className="px-6 py-4 text-sm text-navy-700 font-medium">Institutional memory</td>
-                  <td className="px-6 py-4 text-sm text-navy-500">In people's heads</td>
-                  <td className="px-6 py-4 text-sm text-navy-900 font-medium">Searchable, permanent</td>
-                </tr>
-              </tbody>
-            </table>
+          <div className="overflow-x-auto -mx-6 px-6">
+            <div className="overflow-hidden rounded-xl border-2 border-navy-200 min-w-[480px]">
+              <table className="w-full">
+                <thead>
+                  <tr className="bg-navy-100">
+                    <th className="text-left px-4 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm font-medium text-navy-700"></th>
+                    <th className="text-left px-4 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm font-medium text-navy-500">Before Pegasus</th>
+                    <th className="text-left px-4 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm font-medium text-navy-900">After Pegasus</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-navy-200">
+                  <tr className="bg-card">
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-700 font-medium">Hours per deal</td>
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-500">6–8 hrs</td>
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-900 font-medium">1–2 hrs</td>
+                  </tr>
+                  <tr className="bg-card">
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-700 font-medium">IC prep time</td>
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-500">4 hrs</td>
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-900 font-medium">30 min</td>
+                  </tr>
+                  <tr className="bg-card">
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-700 font-medium">Decision docs</td>
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-500">Manual</td>
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-900 font-medium">Automatic</td>
+                  </tr>
+                  <tr className="bg-card">
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-700 font-medium">Memory</td>
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-500">In heads</td>
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-900 font-medium">Searchable</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </section>
@@ -202,20 +204,20 @@ export default function ForInvestors() {
           <h2 className="font-serif text-3xl lg:text-4xl text-navy-950 leading-tight text-balance max-w-2xl mx-auto">
             Your next investment decision shouldn't require a weekend.
           </h2>
-          <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="mt-10 flex flex-col gap-4 items-center">
             <Button 
               asChild
               size="lg"
-              className="bg-navy-900 text-navy-50 hover:bg-navy-800 font-medium px-8"
+              className="bg-navy-900 text-navy-50 hover:bg-navy-800 font-medium px-8 w-full sm:w-auto"
             >
               <Link href="/waitlist">
                 Join the waitlist
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
-            <div className="flex items-center gap-3 px-4 py-2 bg-card border border-navy-200 rounded-lg">
+            <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 px-4 py-3 bg-card border border-navy-200 rounded-lg w-full sm:w-auto">
               <span className="text-sm text-navy-600">Or try it now:</span>
-              <code className="text-sm font-mono text-navy-900 bg-navy-100 px-2 py-1 rounded">
+              <code className="text-xs sm:text-sm font-mono text-navy-900 bg-navy-100 px-2 py-1 rounded break-all">
                 analyze@in.getpegasus.ai
               </code>
             </div>

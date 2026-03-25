@@ -142,13 +142,13 @@ export default function FAQ() {
           
           {/* Search */}
           <div className="mt-8 relative">
-            <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-navy-400" />
+            <Search className="absolute left-3 sm:left-4 top-1/2 -translate-y-1/2 w-4 sm:w-5 h-4 sm:h-5 text-navy-400" />
             <input
               type="text"
               placeholder="Search questions..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-12 pr-4 py-3 bg-card border border-navy-200 rounded-lg text-navy-900 placeholder:text-navy-400 focus:outline-none focus:ring-2 focus:ring-navy-300 focus:border-transparent"
+              className="w-full pl-10 sm:pl-12 pr-4 py-3 bg-card border border-navy-200 rounded-lg text-sm sm:text-base text-navy-900 placeholder:text-navy-400 focus:outline-none focus:ring-2 focus:ring-navy-300 focus:border-transparent"
             />
           </div>
         </div>
@@ -160,7 +160,7 @@ export default function FAQ() {
           <div className="flex flex-wrap gap-2 justify-center">
             <button
               onClick={() => setActiveCategory(null)}
-              className={`px-4 py-2 text-sm rounded-full transition-colors ${
+              className={`px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm rounded-full transition-colors ${
                 !activeCategory
                   ? 'bg-navy-900 text-navy-50'
                   : 'bg-navy-100 text-navy-700 hover:bg-navy-200'
@@ -172,7 +172,7 @@ export default function FAQ() {
               <button
                 key={category.id}
                 onClick={() => setActiveCategory(category.id)}
-                className={`px-4 py-2 text-sm rounded-full transition-colors ${
+                className={`px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm rounded-full transition-colors ${
                   activeCategory === category.id
                     ? 'bg-navy-900 text-navy-50'
                     : 'bg-navy-100 text-navy-700 hover:bg-navy-200'
@@ -247,7 +247,7 @@ export default function FAQ() {
           
           <div className="mt-8 text-center">
             <p className="text-navy-600 mb-4">Or try Pegasus right now:</p>
-            <code className="text-sm font-mono text-navy-900 bg-navy-100 px-3 py-2 rounded border border-navy-200">
+            <code className="text-xs sm:text-sm font-mono text-navy-900 bg-navy-100 px-3 py-2 rounded border border-navy-200 break-all">
               analyze@in.getpegasus.ai
             </code>
           </div>

@@ -176,71 +176,71 @@ export default function Pricing() {
             Compare plans
           </h2>
           
-          <div className="overflow-x-auto">
-            <div className="overflow-hidden rounded-xl border-2 border-navy-200 min-w-[640px]">
+          <div className="overflow-x-auto -mx-6 px-6">
+            <div className="overflow-hidden rounded-xl border-2 border-navy-200 min-w-[560px]">
               <table className="w-full">
                 <thead>
                   <tr className="bg-navy-100">
-                    <th className="text-left px-6 py-4 text-sm font-medium text-navy-700">Feature</th>
-                    <th className="text-center px-6 py-4 text-sm font-medium text-navy-700">Email</th>
-                    <th className="text-center px-6 py-4 text-sm font-medium text-navy-900 bg-navy-200/50">Individual</th>
-                    <th className="text-center px-6 py-4 text-sm font-medium text-navy-700">Team</th>
+                    <th className="text-left px-3 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm font-medium text-navy-700">Feature</th>
+                    <th className="text-center px-2 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm font-medium text-navy-700">Email</th>
+                    <th className="text-center px-2 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm font-medium text-navy-900 bg-navy-200/50">Individual</th>
+                    <th className="text-center px-2 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm font-medium text-navy-700">Team</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-navy-200">
                   <tr className="bg-card">
-                    <td className="px-6 py-4 text-sm text-navy-700">IC-quality briefs</td>
-                    <td className="px-6 py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
-                    <td className="px-6 py-4 text-center bg-navy-50/50"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
-                    <td className="px-6 py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-3 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-700">IC-quality briefs</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center bg-navy-50/50"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
                   </tr>
                   <tr className="bg-card">
-                    <td className="px-6 py-4 text-sm text-navy-700">Live web research</td>
-                    <td className="px-6 py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
-                    <td className="px-6 py-4 text-center bg-navy-50/50"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
-                    <td className="px-6 py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-3 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-700">Live web research</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center bg-navy-50/50"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
                   </tr>
                   <tr className="bg-card">
-                    <td className="px-6 py-4 text-sm text-navy-700">Web dashboard</td>
-                    <td className="px-6 py-4 text-center text-navy-400">—</td>
-                    <td className="px-6 py-4 text-center bg-navy-50/50"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
-                    <td className="px-6 py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-3 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-700">Web dashboard</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center text-navy-400">—</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center bg-navy-50/50"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
                   </tr>
                   <tr className="bg-card">
-                    <td className="px-6 py-4 text-sm text-navy-700">Deal history & search</td>
-                    <td className="px-6 py-4 text-center text-navy-400">—</td>
-                    <td className="px-6 py-4 text-center bg-navy-50/50"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
-                    <td className="px-6 py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-3 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-700">Deal history</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center text-navy-400">—</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center bg-navy-50/50"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
                   </tr>
                   <tr className="bg-card">
-                    <td className="px-6 py-4 text-sm text-navy-700">Investment memory</td>
-                    <td className="px-6 py-4 text-center text-navy-400">—</td>
-                    <td className="px-6 py-4 text-center bg-navy-50/50"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
-                    <td className="px-6 py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-3 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-700">Memory layer</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center text-navy-400">—</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center bg-navy-50/50"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
                   </tr>
                   <tr className="bg-card">
-                    <td className="px-6 py-4 text-sm text-navy-700">Fund analysis (LP/GP)</td>
-                    <td className="px-6 py-4 text-center text-navy-400">—</td>
-                    <td className="px-6 py-4 text-center bg-navy-50/50"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
-                    <td className="px-6 py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-3 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-700">Fund analysis</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center text-navy-400">—</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center bg-navy-50/50"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
                   </tr>
                   <tr className="bg-card">
-                    <td className="px-6 py-4 text-sm text-navy-700">Shared workspace</td>
-                    <td className="px-6 py-4 text-center text-navy-400">—</td>
-                    <td className="px-6 py-4 text-center bg-navy-50/50 text-navy-400">—</td>
-                    <td className="px-6 py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-3 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-700">Shared workspace</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center text-navy-400">—</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center bg-navy-50/50 text-navy-400">—</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
                   </tr>
                   <tr className="bg-card">
-                    <td className="px-6 py-4 text-sm text-navy-700">IC committee workflow</td>
-                    <td className="px-6 py-4 text-center text-navy-400">—</td>
-                    <td className="px-6 py-4 text-center bg-navy-50/50 text-navy-400">—</td>
-                    <td className="px-6 py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-3 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-700">IC workflow</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center text-navy-400">—</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center bg-navy-50/50 text-navy-400">—</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
                   </tr>
                   <tr className="bg-card">
-                    <td className="px-6 py-4 text-sm text-navy-700">SSO + user management</td>
-                    <td className="px-6 py-4 text-center text-navy-400">—</td>
-                    <td className="px-6 py-4 text-center bg-navy-50/50 text-navy-400">—</td>
-                    <td className="px-6 py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
+                    <td className="px-3 sm:px-6 py-3 sm:py-4 text-xs sm:text-sm text-navy-700">SSO</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center text-navy-400">—</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center bg-navy-50/50 text-navy-400">—</td>
+                    <td className="px-2 sm:px-6 py-3 sm:py-4 text-center"><Check className="w-4 h-4 text-emerald-500 mx-auto" /></td>
                   </tr>
                 </tbody>
               </table>
@@ -276,10 +276,10 @@ export default function Pricing() {
           <p className="mt-6 text-navy-600 text-lg max-w-xl mx-auto leading-relaxed">
             No commitment required. Forward a deck and see what Pegasus can do.
           </p>
-          <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-            <div className="flex items-center gap-3 px-6 py-3 bg-navy-100 border border-navy-200 rounded-lg">
+          <div className="mt-10 flex justify-center">
+            <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 px-4 sm:px-6 py-3 bg-navy-100 border border-navy-200 rounded-lg w-full sm:w-auto max-w-md">
               <span className="text-sm text-navy-600">Try it free:</span>
-              <code className="text-sm font-mono text-navy-900 bg-card px-2 py-1 rounded border border-navy-200">
+              <code className="text-xs sm:text-sm font-mono text-navy-900 bg-card px-2 py-1 rounded border border-navy-200 break-all">
                 analyze@in.getpegasus.ai
               </code>
             </div>

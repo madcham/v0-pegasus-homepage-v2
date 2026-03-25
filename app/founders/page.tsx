@@ -22,10 +22,10 @@ export default function ForFounders() {
             </p>
             
             {/* CTA */}
-            <div className="mt-10 flex flex-col sm:flex-row gap-4">
-              <div className="flex items-center gap-3 px-4 py-3 bg-card border border-navy-200 rounded-lg">
+            <div className="mt-10">
+              <div className="flex flex-col sm:flex-row items-start sm:items-center gap-2 sm:gap-3 px-4 py-3 bg-card border border-navy-200 rounded-lg">
                 <span className="text-sm text-navy-600">Forward your deck to:</span>
-                <code className="text-sm font-mono text-navy-900 bg-navy-100 px-2 py-1 rounded">
+                <code className="text-xs sm:text-sm font-mono text-navy-900 bg-navy-100 px-2 py-1 rounded break-all">
                   analyze@in.getpegasus.ai
                 </code>
               </div>
@@ -159,10 +159,10 @@ export default function ForFounders() {
           <p className="mt-6 text-navy-300 text-lg max-w-xl mx-auto leading-relaxed">
             Forward your deck. Get clarity. Raise smarter.
           </p>
-          <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-            <div className="flex items-center gap-3 px-6 py-3 bg-navy-900 border border-navy-700 rounded-lg">
+          <div className="mt-10 flex justify-center">
+            <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 px-4 sm:px-6 py-3 bg-navy-900 border border-navy-700 rounded-lg w-full sm:w-auto max-w-md">
               <span className="text-sm text-navy-400">Send your deck to:</span>
-              <code className="text-sm font-mono text-navy-50 bg-navy-800 px-2 py-1 rounded">
+              <code className="text-xs sm:text-sm font-mono text-navy-50 bg-navy-800 px-2 py-1 rounded break-all">
                 analyze@in.getpegasus.ai
               </code>
             </div>
