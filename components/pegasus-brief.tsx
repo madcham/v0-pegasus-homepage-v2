@@ -11,7 +11,7 @@ export function PegasusBrief() {
             <div className="flex flex-wrap items-center gap-1.5 sm:gap-3">
               <span className="text-navy-50 font-serif text-xs sm:text-sm tracking-wider">PEGASUS BRIEF</span>
               <span className="text-navy-400 text-xs">on</span>
-              <span className="text-navy-50 font-medium text-xs sm:text-sm">Salcit Technologies</span>
+              <span className="text-navy-50 font-medium text-xs sm:text-sm">Acme Health Technologies</span>
             </div>
             <div className="flex items-center gap-2 sm:gap-3">
               <span className="inline-flex items-center gap-1 sm:gap-1.5 px-2 sm:px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-500 text-[10px] sm:text-xs font-medium">
@@ -76,15 +76,15 @@ export function PegasusBrief() {
             <ul className="space-y-2.5">
               <li className="flex items-start gap-2">
                 <Check className="w-3.5 h-3.5 text-emerald-500 mt-0.5 shrink-0" />
-                <span className="text-xs text-navy-700 leading-relaxed">CTO has direct domain expertise in signal processing from DRDO/TI/HP</span>
+                <span className="text-xs text-navy-700 leading-relaxed">CEO has 15 years domain expertise with three prior healthtech ventures</span>
               </li>
               <li className="flex items-start gap-2">
                 <Check className="w-3.5 h-3.5 text-emerald-500 mt-0.5 shrink-0" />
-                <span className="text-xs text-navy-700 leading-relaxed">Respiratory diseases are 3rd leading cause of death globally</span>
+                <span className="text-xs text-navy-700 leading-relaxed">Chronic disease management market exceeds $200B globally</span>
               </li>
               <li className="flex items-start gap-2">
                 <Check className="w-3.5 h-3.5 text-emerald-500 mt-0.5 shrink-0" />
-                <span className="text-xs text-navy-700 leading-relaxed">Surpasses WHO gold standard with 8 clinical validations</span>
+                <span className="text-xs text-navy-700 leading-relaxed">Clinical validation completed across four major hospital networks</span>
               </li>
             </ul>
           </div>
@@ -98,15 +98,15 @@ export function PegasusBrief() {
             <ul className="space-y-2.5">
               <li className="flex items-start gap-2">
                 <AlertTriangle className="w-3.5 h-3.5 text-amber-500 mt-0.5 shrink-0" />
-                <span className="text-xs text-navy-700 leading-relaxed">Revenue flat-lined at $111K despite 3+ years of operation</span>
+                <span className="text-xs text-navy-700 leading-relaxed">Revenue flat at $180K despite two years of commercial operation</span>
               </li>
               <li className="flex items-start gap-2">
                 <AlertTriangle className="w-3.5 h-3.5 text-amber-500 mt-0.5 shrink-0" />
-                <span className="text-xs text-navy-700 leading-relaxed">TAM figures appear inflated without clear path to capture</span>
+                <span className="text-xs text-navy-700 leading-relaxed">Market sizing methodology combines adjacent segments without clear capture path</span>
               </li>
               <li className="flex items-start gap-2">
                 <AlertTriangle className="w-3.5 h-3.5 text-amber-500 mt-0.5 shrink-0" />
-                <span className="text-xs text-navy-700 leading-relaxed">350K assessments suggests poor unit economics</span>
+                <span className="text-xs text-navy-700 leading-relaxed">Unit economics unclear given gap between usage volume and revenue</span>
               </li>
             </ul>
           </div>
@@ -116,7 +116,7 @@ export function PegasusBrief() {
         <div className="px-4 sm:px-6 py-3 sm:py-4 bg-red-500/5 border-t border-navy-200">
           <p className="text-xs text-navy-500 tracking-wider mb-2">WARNING SIGNS</p>
           <p className="text-xs text-navy-700 leading-relaxed">
-            Solution looking for problem - multiple use cases may indicate lack of focus. Conservative projections showing 10x growth from $111K to $1.56M in 18 months.
+            Engagement metrics strong but monetization unproven. Multiple pivot attempts visible in product roadmap history.
           </p>
         </div>
 
@@ -126,11 +126,11 @@ export function PegasusBrief() {
           <div className="space-y-2">
             <div className="flex items-start gap-2">
               <span className="shrink-0 px-1.5 py-0.5 bg-red-500/10 text-red-500 text-[10px] font-medium rounded">MUST ANSWER</span>
-              <span className="text-xs text-navy-700 leading-relaxed">Why has revenue remained flat at ~$111K despite 350K assessments?</span>
+              <span className="text-xs text-navy-700 leading-relaxed">Why has revenue plateaued despite growing user base?</span>
             </div>
             <div className="flex items-start gap-2">
               <span className="shrink-0 px-1.5 py-0.5 bg-red-500/10 text-red-500 text-[10px] font-medium rounded">MUST ANSWER</span>
-              <span className="text-xs text-navy-700 leading-relaxed">What specific FDA pathway and timeline are you pursuing?</span>
+              <span className="text-xs text-navy-700 leading-relaxed">What is the regulatory pathway and timeline for expansion markets?</span>
             </div>
           </div>
         </div>

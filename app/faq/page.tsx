@@ -157,10 +157,10 @@ export default function FAQ() {
       {/* Category Filters */}
       <section className="pb-8">
         <div className="mx-auto max-w-3xl px-6 lg:px-8">
-          <div className="flex flex-wrap gap-2 justify-center">
+          <div className="flex gap-2 overflow-x-auto pb-2 sm:pb-0 sm:flex-wrap sm:justify-center sm:overflow-visible scrollbar-hide">
             <button
               onClick={() => setActiveCategory(null)}
-              className={`px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm rounded-full transition-colors ${
+              className={`shrink-0 px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm rounded-full transition-colors whitespace-nowrap ${
                 !activeCategory
                   ? 'bg-navy-900 text-navy-50'
                   : 'bg-navy-100 text-navy-700 hover:bg-navy-200'
@@ -172,7 +172,7 @@ export default function FAQ() {
               <button
                 key={category.id}
                 onClick={() => setActiveCategory(category.id)}
-                className={`px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm rounded-full transition-colors ${
+                className={`shrink-0 px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm rounded-full transition-colors whitespace-nowrap ${
                   activeCategory === category.id
                     ? 'bg-navy-900 text-navy-50'
                     : 'bg-navy-100 text-navy-700 hover:bg-navy-200'
