@@ -17,8 +17,8 @@ export function Footer() {
           <div>
             <h4 className="text-xs tracking-wider text-navy-400 mb-4">PRODUCT</h4>
             <ul className="space-y-3">
-              <li><Link href="/founders" className="text-sm text-navy-200 hover:text-navy-50 transition-colors">For Founders</Link></li>
-              <li><Link href="/investors" className="text-sm text-navy-200 hover:text-navy-50 transition-colors">For Investors</Link></li>
+              <li><Link href="/for-founders" className="text-sm text-navy-200 hover:text-navy-50 transition-colors">For Founders</Link></li>
+              <li><Link href="/for-investors" className="text-sm text-navy-200 hover:text-navy-50 transition-colors">For Investors</Link></li>
               <li><Link href="/pricing" className="text-sm text-navy-200 hover:text-navy-50 transition-colors">Pricing</Link></li>
               <li><Link href="/faq" className="text-sm text-navy-200 hover:text-navy-50 transition-colors">FAQ</Link></li>
             </ul>
