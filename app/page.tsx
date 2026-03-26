@@ -3,7 +3,7 @@ import { Footer } from '@/components/footer'
 import { AgentCard } from '@/components/agent-card'
 import { PegasusBrief } from '@/components/pegasus-brief'
 import { Button } from '@/components/ui/button'
-import { ArrowRight, Lock, Shield, X } from 'lucide-react'
+import { ArrowRight, Shield, X } from 'lucide-react'
 import Link from 'next/link'
 
 const agents = [
@@ -51,13 +51,13 @@ export default function Home() {
       <Navigation />
       
       {/* Hero Section */}
-      <section className="pt-32 pb-20 lg:pt-40 lg:pb-32">
+      <section className="pt-24 sm:pt-32 pb-16 sm:pb-20 lg:pt-40 lg:pb-32">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="max-w-3xl">
-            <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-navy-950 leading-tight text-balance">
+            <h1 className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-navy-950 leading-tight text-balance">
               Every deal you've ever seen. Every deal in front of you now. Every deal worth seeing before it arrives.
             </h1>
-            <p className="mt-6 text-lg lg:text-xl text-navy-600 leading-relaxed max-w-2xl">
+            <p className="mt-4 sm:mt-6 text-base sm:text-lg lg:text-xl text-navy-600 leading-relaxed max-w-2xl">
               One platform. One memory. A team of AI analysts that knows your thesis better with every decision you make.
             </p>
             
@@ -87,11 +87,7 @@ export default function Home() {
       {/* Trust Signal Strip */}
       <section className="py-6 bg-navy-100 border-y border-navy-200">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-12 lg:gap-16">
-            <div className="flex items-center gap-2 text-navy-700">
-              <Lock className="w-4 h-4" />
-              <span className="text-sm">API-only AI processing</span>
-            </div>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-12 lg:gap-16">
             <div className="flex items-center gap-2 text-navy-700">
               <Shield className="w-4 h-4" />
               <span className="text-sm">TLS + TDE encryption</span>
@@ -187,7 +183,7 @@ export default function Home() {
               </p>
               <ul className="mt-6 space-y-2 text-sm text-navy-400">
                 <li>IC-ready brief in minutes</li>
-                <li>Six-dimension analysis</li>
+                <li>Multi-dimension analysis</li>
                 <li>Prioritized due diligence questions</li>
               </ul>
             </div>

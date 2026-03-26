@@ -9,7 +9,7 @@ export function Footer() {
           <div className="col-span-2">
             <span className="font-serif text-xl sm:text-2xl tracking-tight">PEGASUS</span>
             <p className="mt-3 sm:mt-4 text-navy-300 text-xs sm:text-sm leading-relaxed max-w-md">
-              The analyst who never forgets. Every company you evaluate strengthens every evaluation that follows.
+              Past deals, current analysis, future signals. One platform, with memory.
             </p>
           </div>
 
