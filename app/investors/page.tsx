@@ -1,7 +1,7 @@
 import { Navigation } from '@/components/navigation'
 import { Footer } from '@/components/footer'
 import { Button } from '@/components/ui/button'
-import { ArrowRight, Check, Shield, Eye, TrendingUp } from 'lucide-react'
+import { ArrowRight, Check, Shield, Eye, TrendingUp, Lock, X } from 'lucide-react'
 import Link from 'next/link'
 
 export default function ForInvestors() {
@@ -26,6 +26,26 @@ export default function ForInvestors() {
             <p className="mt-4 text-lg text-navy-900 font-medium leading-relaxed">
               Pegasus is that pattern recognition. Available now.
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Trust Signal Strip */}
+      <section className="py-6 bg-navy-100 border-y border-navy-200">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-12 lg:gap-16">
+            <div className="flex items-center gap-2 text-navy-700">
+              <Lock className="w-4 h-4" />
+              <span className="text-sm">API-only AI processing</span>
+            </div>
+            <div className="flex items-center gap-2 text-navy-700">
+              <Shield className="w-4 h-4" />
+              <span className="text-sm">TLS + TDE encryption</span>
+            </div>
+            <div className="flex items-center gap-2 text-navy-700">
+              <X className="w-4 h-4" />
+              <span className="text-sm">Your data never trains AI models</span>
+            </div>
           </div>
         </div>
       </section>

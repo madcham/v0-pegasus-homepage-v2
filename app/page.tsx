@@ -3,7 +3,7 @@ import { Footer } from '@/components/footer'
 import { AgentCard } from '@/components/agent-card'
 import { PegasusBrief } from '@/components/pegasus-brief'
 import { Button } from '@/components/ui/button'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, Lock, Shield, X } from 'lucide-react'
 import Link from 'next/link'
 
 const agents = [
@@ -79,6 +79,26 @@ export default function Home() {
                   analyze@in.getpegasus.ai
                 </code>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Trust Signal Strip */}
+      <section className="py-6 bg-navy-100 border-y border-navy-200">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-12 lg:gap-16">
+            <div className="flex items-center gap-2 text-navy-700">
+              <Lock className="w-4 h-4" />
+              <span className="text-sm">API-only AI processing</span>
+            </div>
+            <div className="flex items-center gap-2 text-navy-700">
+              <Shield className="w-4 h-4" />
+              <span className="text-sm">TLS + TDE encryption</span>
+            </div>
+            <div className="flex items-center gap-2 text-navy-700">
+              <X className="w-4 h-4" />
+              <span className="text-sm">Your data never trains AI models</span>
             </div>
           </div>
         </div>

@@ -12,6 +12,7 @@ const categories = [
   { id: 'features', name: 'Features' },
   { id: 'access', name: 'Access & Pricing' },
   { id: 'integration', name: 'Integration' },
+  { id: 'security', name: 'Security & Privacy' },
   { id: 'support', name: 'Support' },
 ]
 
@@ -89,6 +90,12 @@ const faqs = [
     category: 'integration',
     question: 'Can Pegasus integrate with my existing workflow?',
     answer: 'For Team plan users, yes. Pegasus supports export in standard formats, API access for custom integrations, and is building connections to common CRM and deal management tools.',
+  },
+  // Security & Privacy
+  {
+    category: 'security',
+    question: 'How does Pegasus handle my data?',
+    answer: 'When you submit a document to Pegasus, it is processed via API connections to our AI providers: OpenAI, Anthropic, and Perplexity. Unlike consumer AI products, API usage means your data is never used to train AI models and is not retained by those providers after processing. Your documents remain yours. Full details at getpegasus.ai/privacy.',
   },
   // Support
   {
